@@ -5,7 +5,7 @@
 {% block title %}{% translate 'Add Installment Plan' %}{% endblock %}
 
 {% block body %}
-<form hx-post="{% url 'installments_add' %}" hx-target="#generic-offcanvas" novalidate>
+<form hx-post="{% url 'installment_plan_add' %}" hx-target="#generic-offcanvas" novalidate>
     {% crispy form %}
 </form>
 {% endblock %}
